@@ -1,0 +1,492 @@
+body{
+font-family:Arial;
+background:#020617;
+color:white;
+margin:0;
+}
+
+header{
+text-align:center;
+padding:20px;
+font-size:26px;
+background:#020617;
+border-bottom:2px solid #22c55e;
+}
+
+.stats{
+display:flex;
+gap:20px;
+padding:20px;
+}
+
+.stat{
+flex:1;
+background:#0f172a;
+padding:20px;
+border-radius:10px;
+text-align:center;
+border:1px solid #22c55e;
+}
+
+.title{
+padding-left:20px;
+}
+
+.pc-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:20px;
+padding:20px;
+}
+
+.pc-card{
+background:#0f172a;
+border:1px solid #1e293b;
+padding:20px;
+border-radius:10px;
+text-align:center;
+}
+
+.status-free{
+color:#22c55e;
+}
+
+.status-busy{
+color:#ef4444;
+}
+
+button{
+padding:8px 12px;
+margin:5px;
+border:none;
+border-radius:6px;
+background:#22c55e;
+cursor:pointer;
+color:white;
+}
+
+button:hover{
+background:#16a34a;
+}
+
+.reset{
+background:#ef4444;
+}
+
+.bottom{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:20px;
+padding:20px;
+}
+
+.panel{
+background:#0f172a;
+padding:20px;
+border-radius:10px;
+border:1px solid #1e293b;
+}
+
+input,select{
+padding:8px;
+margin:5px;
+border-radius:5px;
+border:none;
+}
+
+#notification{
+position:fixed;
+top:20px;
+right:20px;
+background:#22c55e;
+padding:15px;
+border-radius:8px;
+display:none;
+}
+
+.controls{
+padding:20px;
+display:flex;
+gap:10px;
+}
+
+.progress{
+width:100%;
+height:6px;
+background:#1e293b;
+border-radius:5px;
+margin-top:10px;
+overflow:hidden;
+}
+
+.bar{
+height:100%;
+width:0%;
+background:#22c55e;
+transition:0.5s;
+}
+
+.pc-card:hover{
+transform:scale(1.03);
+border:1px solid #22c55e;
+box-shadow:0 0 10px #22c55e55;
+}
+
+#notification{
+position:fixed;
+top:20px;
+right:20px;
+background:#22c55e;
+padding:15px;
+border-radius:8px;
+display:none;
+box-shadow:0 0 15px #22c55e;
+}
+
+body{
+
+background:linear-gradient(180deg,#020617,#000000);
+
+}
+
+header{
+
+box-shadow:0 0 20px #22c55e33;
+
+}
+
+.stat{
+
+box-shadow:0 0 10px #22c55e22;
+
+}
+
+.panel{
+
+box-shadow:0 0 10px #22c55e22;
+
+}
+
+button{
+
+box-shadow:0 0 10px #22c55e44;
+
+}
+
+button:hover{
+
+box-shadow:0 0 15px #22c55e;
+
+}
+
+h1{
+
+color:#22c55e;
+text-shadow:0 0 10px #22c55e;
+
+}
+/* ORDER LIST */
+
+#orderList{
+list-style:none;
+padding:0;
+margin-top:15px;
+max-height:200px;
+overflow-y:auto;
+}
+
+#orderList li{
+background:#020617;
+padding:10px;
+margin-bottom:8px;
+border-radius:6px;
+border-left:4px solid #22c55e;
+display:flex;
+justify-content:space-between;
+align-items:center;
+font-size:14px;
+animation:fadeIn 0.3s ease;
+}
+
+/* LOG */
+
+#log{
+list-style:none;
+padding:0;
+margin-top:15px;
+max-height:300px;
+overflow-y:auto;
+}
+
+#log li{
+background:#020617;
+padding:10px;
+margin-bottom:8px;
+border-radius:6px;
+border-left:4px solid #3b82f6;
+font-size:13px;
+animation:fadeIn 0.3s ease;
+}
+
+/* SCROLL BAR */
+
+#log::-webkit-scrollbar,
+#orderList::-webkit-scrollbar{
+width:6px;
+}
+
+#log::-webkit-scrollbar-thumb,
+#orderList::-webkit-scrollbar-thumb{
+background:#22c55e;
+border-radius:5px;
+}
+
+/* INPUT GROUP */
+
+.panel input,
+.panel select{
+background:#020617;
+color:white;
+border:1px solid #1e293b;
+}
+
+/* ANIMATION */
+
+@keyframes fadeIn{
+
+from{
+opacity:0;
+transform:translateY(5px);
+}
+
+to{
+opacity:1;
+transform:translateY(0);
+}
+
+}
+/* CYBERPUNK DASHBOARD */
+
+.dashboard{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:20px;
+padding:20px;
+}
+
+.card{
+background:#020617;
+border:1px solid #22c55e;
+padding:20px;
+border-radius:10px;
+text-align:center;
+box-shadow:0 0 10px #22c55e44;
+transition:0.3s;
+}
+
+.card:hover{
+box-shadow:
+0 0 10px #22c55e,
+0 0 20px #22c55e;
+transform:translateY(-3px);
+}
+
+/* CHART PANEL */
+
+.chart-panel{
+margin:20px;
+padding:20px;
+background:#020617;
+border:1px solid #22c55e;
+border-radius:10px;
+box-shadow:0 0 10px #22c55e33;
+}
+
+canvas{
+background:#020617;
+}
+
+/* CYBERPUNK GLOW */
+
+header{
+box-shadow:0 0 15px #22c55e33;
+}
+
+button{
+box-shadow:0 0 5px #22c55e44;
+}
+
+button:hover{
+box-shadow:
+0 0 10px #22c55e,
+0 0 20px #22c55e;
+}
+
+/* GRID FEEL LIKE SOFTWARE */
+
+.pc-grid{
+grid-template-columns:repeat(auto-fill,minmax(230px,1fr));
+}
+
+/* LOGIN CYBERPUNK */
+
+.login-box{
+background:#020617;
+border:1px solid #22c55e;
+box-shadow:
+0 0 15px #22c55e44;
+}
+
+.login-box h2{
+text-shadow:0 0 10px #22c55e;
+}
+
+.status-warning{
+color:#facc15;
+}
+
+.status-finish{
+color:#22c55e;
+}
+
+.paket{
+width:100%;
+padding:6px;
+margin:8px 0;
+background:#020617;
+color:white;
+border:1px solid #22c55e;
+border-radius:5px;
+}
+
+.food-menu{
+display:grid;
+grid-template-columns:repeat(2,1fr);
+gap:10px;
+margin-bottom:15px;
+}
+
+.food-menu button{
+background:#0f172a;
+border:1px solid #22c55e;
+padding:12px;
+font-size:14px;
+cursor:pointer;
+}
+
+.food-menu button:hover{
+box-shadow:0 0 10px #22c55e;
+transform:scale(1.05);
+}
+
+.food-order{
+display:flex;
+gap:10px;
+margin-bottom:10px;
+}
+
+.food-total{
+font-size:18px;
+margin-bottom:10px;
+color:#22c55e;
+}
+
+.order-list{
+max-height:200px;
+overflow-y:auto;
+}
+
+.order-card{
+display:flex;
+justify-content:space-between;
+background:#020617;
+padding:8px;
+margin-bottom:6px;
+border-radius:5px;
+border:1px solid #1e293b;
+}
+
+.order-card button{
+background:#ef4444;
+}
+
+.radar-panel{
+padding:20px;
+}
+
+.radar{
+background:#020617;
+border:1px solid #22c55e;
+padding:20px;
+border-radius:10px;
+}
+
+#radarGrid{
+display:grid;
+grid-template-columns:repeat(5,1fr);
+gap:10px;
+}
+
+.radar-dot{
+padding:10px;
+text-align:center;
+border:1px solid #1e293b;
+border-radius:6px;
+background:#0f172a;
+}
+
+.radar-active{
+background:#22c55e;
+color:black;
+box-shadow:0 0 10px #22c55e;
+}
+
+.food-shop{
+padding:20px;
+}
+
+.food-grid{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:15px;
+}
+
+.food-item{
+background:#0f172a;
+padding:20px;
+text-align:center;
+border-radius:10px;
+cursor:pointer;
+border:1px solid #1e293b;
+}
+
+.food-item:hover{
+transform:scale(1.05);
+border:1px solid #22c55e;
+box-shadow:0 0 15px #22c55e55;
+}
+
+.food-item span{
+color:#22c55e;
+}
+
+.report-panel{
+padding:20px;
+}
+
+#reportTable{
+width:100%;
+border-collapse:collapse;
+}
+
+#reportTable th,
+#reportTable td{
+border:1px solid #1e293b;
+padding:8px;
+text-align:center;
+}
+
+#reportTable th{
+background:#0f172a;
+color:#22c55e;
+}

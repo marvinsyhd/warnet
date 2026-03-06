@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Cyber Warnet System</title>
+<link rel="stylesheet" href="style.css">
+<button onclick="logout()" class="logout">Logout</button>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+<header>
+<h1>CYBER WARNET CONTROL PANEL</h1>
+</header>
+
+<section class="stats">
+
+<div class="stat">
+<h3>Pendapatan</h3>
+<p id="income">Rp 0</p>
+</div>
+
+<div class="stat">
+<h3>PC Aktif</h3>
+<p id="activePC">0</p>
+</div>
+
+<section class="dashboard">
+
+<div class="card">
+<h3>Total Pendapatan</h3>
+<p id="incomeStat">Rp 0</p>
+</div>
+
+<div class="card">
+<h3>Makanan Terjual</h3>
+<p id="foodStat">Rp 0</p>
+</div>
+
+<div class="card">
+<h3>PC Aktif</h3>
+<p id="pcStat">0</p>
+</div>
+
+</section>
+
+<section class="chart-panel">
+
+<h2>Grafik Pendapatan</h2>
+
+<canvas id="incomeChart"></canvas>
+
+</section>
+
+<section class="panel">
+
+<h2>Grafik Pendapatan</h2>
+
+<canvas id="incomeChart"></canvas>
+
+<button onclick="exportExcel()">Export Excel</button>
+<section class="report-panel">
+
+<h2>Laporan Transaksi Hari Ini</h2>
+
+<table id="reportTable">
+
+<tr>
+<th>Waktu</th>
+<th>PC</th>
+<th>Total</th>
+</tr>
+
+</table>
+
+<button onclick="exportExcel()">Export Excel</button>
+
+</section>
+
+</section>
+
+</section>
+
+<section class="radar-panel">
+
+<h2>Monitoring PC</h2>
+
+<div class="radar">
+
+<div id="radarGrid"></div>
+
+</div>
+
+</section>
+
+<h2 class="title">Daftar Komputer</h2>
+
+<div class="controls">
+
+<input type="text" id="searchPC" placeholder="Cari PC..." onkeyup="searchPC()">
+
+<button onclick="resetAll()">Reset Semua PC</button>
+
+</div>
+
+<div id="pcContainer" class="pc-grid"></div>
+
+<section class="bottom">
+
+<div class="panel food-panel">
+
+<section class="food-shop">
+
+<h2>Kantin Warnet</h2>
+
+<div class="food-grid">
+
+<div class="food-item" onclick="quickFood('Mie Instan',10000)">
+🍜
+<p>Mie Instan</p>
+<span>10k</span>
+</div>
+
+<div class="food-item" onclick="quickFood('Kopi',5000)">
+☕
+<p>Kopi</p>
+<span>5k</span>
+</div>
+
+<div class="food-item" onclick="quickFood('Teh',4000)">
+🍵
+<p>Teh</p>
+<span>4k</span>
+</div>
+
+<div class="food-item" onclick="quickFood('Snack',8000)">
+🍪
+<p>Snack</p>
+<span>8k</span>
+</div>
+
+</div>
+
+</section>
+
+<div class="food-order">
+
+<input id="pcNumber" type="number" placeholder="Nomor PC">
+<input id="qty" type="number" placeholder="Jumlah">
+
+</div>
+
+<div class="food-total">
+
+Total Pesanan: <span id="foodTotal">Rp 0</span>
+
+</div>
+
+<div class="order-list">
+
+<ul id="orderList"></ul>
+
+</div>
+
+</div>
+
+<div class="panel">
+
+<h2>📊 Log Aktivitas</h2>
+
+<ul id="log"></ul>
+
+</div>
+
+</section>
+
+<div id="notification"></div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
